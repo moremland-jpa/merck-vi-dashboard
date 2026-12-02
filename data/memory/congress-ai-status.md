@@ -3,20 +3,29 @@ name: congress-ai-status
 description: "Congress AI -- ESMO data drop + Abstract Library link Fri Sep 25; Sep 17 Adebayo demo well received but environment gave no output, re-record targeted Sep 30 after Congress Ops changes; abstract tiering experiment (Ante Harxhi, CV) now ahead of SEP retrospective, and per Sep 28 update may extend to other TAs + a CI-perspective experiment (ACC as content example); JPA owes ESMO/AHA workflow one-pager (MRL one delivered); leads out this week for 2027 planning. As of Sep 28, 2026; Oct 21 update: write-up demos Oct 15-16 done, QRG + video posted by Shannon, AHA demo Oct 29."
 summary:
   stands: "ESMO and AHA ran smoothly and early survey feedback is strongly positive. The 2027 plan is to roll out effective Jan 1, starting digital planning with ASCO GI and GU."
-  latest: "At the Nov 19 check-in the team noted a scaling one-pager, ESMO wrap-up results and EPAM's list of desired tech updates for early December. How the Nov 16 leaders' scaling call went has not been briefed yet."
-  next: "Shannon presents to the Congress Excellence Work Group Mon Nov 30, the CI team must approve a Larvol-style API feed (the main blocker), and the Dec 9 in-person agenda gets finalized."
+  latest: "The Nov 16 scaling call never happened; leaders were told incremental scaling continues, effective January. Dec 8 (3:30-5:30 pm, welcome and year in review) and Dec 9 (Genesis, Congress AI and Data as a Product, innovation) agendas are updated, and we need to ask who leads each section."
+  next: "Get the Nov 30 Work Group readout and the Dec 1 CI team call outcome (the API feed is the main blocker), confirm Dec 9 times with Cinnamon, and receive EPAM's Q1 tech list before the Dec 8-9 meetings."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 4b881dac-e446-4b63-b338-c9ba1f6228ea
-  modified: 2026-11-05T18:39:47.177Z
+  modified: 2026-12-02T18:26:03.935Z
 ---
 
 ## Current State (Sep 23, 2026; updated Nov 20)
 
 **Target:** ESMO 2026 (Madrid, Oct 23-27) as the first scaled execution; AHA follows with the CV team.
 
-- **Nov 19 check-in notes (from the tracker's Meeting Notes tab, typed in the meeting; the Nov 16 call outcomes were NOT briefed):**
+- **Nov 19 check-in, transcript detail (Shannon; supersedes the "not briefed" note for the scaling call):**
+  - **The Nov 16 scaling call did not take place.** Leaders exchanged emails instead, after the one-pager (well received). Questions were "why can't you scale to everybody quickly"; Shannon and Patrick answered three times, three ways, and Patrick explained again that AI rights are still missing. Takeaway Merck leaders reached: incremental scaling is the success, and everything continues rolling out **effective January, not waiting for ASCO**. When savings start depends on the Congress Ops team; Shannon had a call with them that morning on their 2027 strategy ("go as fast as we can").
+  - **Jen Hess** (former compliance lead for the division, now reporting into Linda Colmar, who leads the professional-society and patient part of the org) was the one asking how quickly to scale and was fully supportive, though she knows these were controlled experiments. Shannon was taken aback. Call with **Margaret O'Neill** and others in early December on this. Matt's read: asking to scale implies it is okay, but Legal clearance is still ambiguous ("dancing around it").
+  - **Data rights path:** Shannon and Patrick are putting contracting back on the professional societies and seeking clarity with Jagruti and the CI team on who should own congress data long term; they will keep pushing for decisions or let the Congress Excellence workstream take it on.
+  - **Blocker detail:** permission from the CI team to seek an API feed of Larvol-like data; a call with the **AVP of the CI team is set for Dec 1** (Shannon: she could have answered by email). ASCO GI uses a different feed (Shannon thinks Prescient). Plan: Congress Ops starts using the digital planning tool in **late January with a spreadsheet as backup** (ASCO GI), then GU the other way round, scaling incrementally. The V&I Data Lake team agrees a centralized library depends on the data ("liberating the data").
+  - **ESMO/AHA:** Shannon presents to the Congress Excellence Work Group the Monday after Thanksgiving (Nov 30): ESMO draft-vs-published comparison, survey results, and EPAM's analysis of every change from "generate" to hand-off to the medical writer. AHA: the EDSA and medical writer have not finished their report, so the first draft and publication are still awaited. ESMO readership could not be measured (sent as PDF again, an administrative miss); Congress Ops is asked to send a short URL so opens can be counted, starting with AHA. (Shannon asked that the word "secretly" be dropped from the transcript; the intent was not altering reader behavior.)
+  - **Dec 9 prep:** Rita and EPAM are compiling the list of next tech capabilities with effort estimates, due early December, to prioritize Q1 at the face to face.
+  - **Face-to-face logistics (decided in the meeting):** a Dec 8 session is added, **3:30-5:30 pm at Upper Gwynedd**: agenda plus welcome and year in review only (Patrick has the 3:00 ESMO/AHA meeting and an org town hall that day; a Merck happy hour starts at 5:30). The Dec 9 9:15 slot comes off and Genesis status and learnings move up; Genesis roadmaps become working sessions on the morning of Dec 9. JPA leads year in review; one slide owner per section, partnering where shared; topic-by-topic decks are fine, stitched afterward. Fallback: a Teams call if schedules change.
+  - **Keystone ask (new, from Patrick):** see the Keystone entry in merck-meeting-cadence; a 20-minute update is planned inside the Dec 9 agenda.
+- **Nov 19 check-in notes (from the tracker's Meeting Notes tab, typed in the meeting):**
   - **Scaling:** Shannon generated a summary one-pager (the Nov 13 slide); everything rolls out effective **Jan 1**, and the questions asked reflect a desire to scale rapidly. Digital planning will be migrated for **ASCO GI (uses Prescient) and GU**. **Primary blocker: permission from the CI team for an API feed of Larvol-like data** (Larvol is now written generically; the tracker's "Larvol" key-contact was removed by Matt).
   - **ESMO wrap-up:** Shannon presents to the Congress Excellence Work Group **Monday after Thanksgiving (Nov 30)** with ESMO draft-update results, survey results and EPAM's analysis of updates. Readership (PDF vs URL) could not be evaluated; **AHA was held up by EDSAs and will be the first URL** readership test.
   - **Dec 9:** EPAM is compiling a list of desired tech updates for review in early December.
@@ -422,10 +431,11 @@ metadata:
 - **SEP integration experiment (Talia, Shannon, Matt):** early-2027 POC unless a new business deadline requires reprioritization.
 - **MRL debrief outputs (Shannon, the team):** produce prototype-generator outputs from available MRL debrief materials and prepare the debrief readout.
 
-## JPA Deliverables / Action Items (updated Nov 5)
+## JPA Deliverables / Action Items (updated Dec 2)
 
 - **Matt: Review Shannon's draft end-to-end ESMO readout** -- she asked for his review once the draft exists (survey out Oct 29; draft in a week or two)
-- **Cinnamon: Draft the Dec 9 in-person agenda** from the Nov 5 discussion; **Shannon: SDLC AI assessment and Congress-data-as-a-product roadmap** flagged for next week's check-in
+- **Face to face, Dec 8 and Dec 9: confirm agendas and section leads (updated Dec 2)** -- ask who will lead each section (one slide owner per section, partnering where shared; topic decks can be stitched together afterward). Dec 8, 3:30-5:30 pm, Upper Gwynedd: welcome and agenda, year in review (JPA leads). Dec 9 morning (JPA proposal, Cinnamon owns the final times): 9:15 Genesis status and learnings; 10:00 break; 10:15 Genesis 2027 roadmap working session; 11:15 Congress AI and Data as a Product; 12:15 wrap-up (decisions and owners), including 20 min on the Feb Keystone meeting. Dec 9 afternoon: innovation field trip, USMA, open forum on building AI capabilities for Merck Medical Affairs. Also: Cinnamon to confirm the Dec 9 times and merge both teams' drafts; add Shannon's first-half 2027 priorities and EPAM's desired tech updates list as inputs. V2 JPA-led sessions deck drafted Nov 30 (see [[project-f2f-dec-deck]]); Dec 8 content not drafted.
+- **Shannon: SDLC AI assessment and Congress-data-as-a-product roadmap** flagged for the check-in
 
 - **Shannon + ePAS: Evaluate Wi-Fi resilience (local cache or equivalent)** -- recreate the event content-loss scenario (Oct 30 follow-up)
 - **Talia + Shannon + Matt: Schedule the SEP integration experiment as an early-2027 POC** -- unless a new business deadline reprioritizes (Oct 30 follow-up)

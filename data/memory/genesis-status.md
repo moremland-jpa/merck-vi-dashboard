@@ -3,7 +3,7 @@ name: genesis-status
 description: "Genesis Sentiment 2.0 -- Oct 28 update: UAT underway; beta for MRL users only targeted Thu Oct 29 with go/no-go on the Wed Oct 28 call; HH access delayed ~2-3 weeks; Oct 23 go/no-go slipped (test DB still processing); Excel export phase 1; scope frozen; XFly team split/remap Oct 30-Nov 3; upload-your-own-insights debated Oct 12. Earlier -- Oct 1-2 Teams: duplicate-findings case was a faulty extraction that was re-run; Jan Chmelar says 500K+ findings will never be 100% right, 105 compute-hours to re-extract all, proposes sample-based quality assessment (Sentiment Analysis part 2 with Peter Baumeister's data scientists Oct 2); filter order decision = one global custom order matching XFly (Adi, Patrick agree). Sep 28 weekly: 'findings' confirmed as launch terminology, real concern is finding-quality not the label; Matt to get code access via Steve Bridgeman and quantify finding-identification issues ASAP; Patrick meeting the former-BI team (Ulf's backfill) Sep 29; adoption risk may be workflow inertia, not awareness. Also Sep 25: confirmed findings-extraction duplicate-findings defect (v2d prompt, fix exists in v2e but not canonical), independently flagged by Matt via dashboard note too; Matt's field-team manual-labeling idea (training data + trust-building) not yet raised with the team; ESMO sentiment ask blocked on 3 open questions; RMSD dropped as Figma source filter; PowerPoint export agreed for demo but Export button still broken. As of Sep 28, 2026."
 summary:
   stands: "Sentiment 2.0 has been in soft launch for about three weeks. The Genesis vs GPTeal comparison is done and reviewed; it points to custom topics (sentiment defined on the fly) as the key to adoption."
-  latest: "Nov 18 Tracker note: Genesis was more repeatable, but users prefer GPTeal for custom-topic sentiment. Nov 19 check-in: Legal/compliance does not want chat turned on, and the insights process is being reworked upstream. How the Nov 16 call went has not been briefed."
+  latest: "Nov 18 Tracker note: Genesis was more repeatable, but users prefer GPTeal for custom-topic sentiment. Nov 19 check-in: Legal/compliance does not want chat turned on, no more releases this year, and the insights process is being reworked upstream. The Nov 16 Genesis call outcomes still have not been briefed."
   next: "Get the Nov 16 call outcomes (Jan's dominant-sentiment test, Kapildev's replication), settle the TA dropdown and disclaimer (Nov 18 weekly), and prioritize the roadmap at the Dec 9 in-person day."
 metadata: 
   node_type: memory
@@ -14,8 +14,17 @@ metadata:
 
 ## Current State (Sep 4, 2026; updated Nov 20)
 
+**JPA position on the medium-term direction (Matt, Nov 30):** the next iteration should combine GPTeal's flexibility (users upload their own data and ask about any topic) with Genesis's platform benefits (structured output, heatmaps, export) and consistent answers, since GPTeal falls short on repeatability. Details in [[project-genesis-next-iteration]]; used in the Dec 8/9 F2F V2 deck.
+
+**Nov 19 check-in, transcript detail (Gem Roy relaying Patrick; Matt):**
+- **"No more releases" is 2026.** Matt said on the call there are no more releases planned "for this year" (what he heard Patrick say earlier that week), and Gem agreed. The tracker note's "2027" was a typo; resolved.
+- **Chat stays off:** Gem got it from Patrick (after Patrick's talks with Legal/compliance) that Genesis chat should not be turned on yet; Legal was glad it is not on for HH. Patrick can add color. Gem was building a readout for Brandon that day.
+- **Other items from Patrick's call with Legal:** standardizing sentiment terminology (status unknown). **Nov 30 call with Caitlin** to prioritize USMA needs for the roadmap (needs from every TA and role plus Brandon's own; first one, two, three).
+- **Insights process overhaul:** the insights process will be revamped and fixed upstream (capture, review, tagging), which affects XFly and then Genesis. Matt's framing for Dec 9: is this a tool people want to use as is, and if not, what do we do. Current position: "we're using it internally, so it's OK."
+- **Dec 9 timing change:** the 9:15 slot comes off and Genesis status and learnings move earlier; Genesis roadmap sessions become working sessions on the morning of Dec 9. Colin: keep Genesis to the second day.
+
 **Nov 19 check-in notes (tracker Meeting Notes tab; typed in the meeting):**
-- **Releases and chat:** the note reads "No more releases planned for 2027" (probably means no more this year, 2026, since Matt had heard one more release was likely; unverified, confirm). **Legal/compliance doesn't want chat functionality turned on** (this changes the Nov 9 plan to put chat back on Sentiment 2.0 first). Many stakeholder inputs for the roadmap; to be prioritized at the Dec 9 face-to-face.
+- **Releases and chat:** the note reads "No more releases planned for 2027"; the transcript confirms it means 2026 ("this year"). **Legal/compliance doesn't want chat functionality turned on** (this changes the Nov 9 plan to put chat back on Sentiment 2.0 first). Many stakeholder inputs for the roadmap; to be prioritized at the Dec 9 face-to-face.
 - **Insights process:** being reworked at a bigger-picture level; fixes need to happen upstream (capture, review, tagging in XFly), which ties to the TA dropdown tagging issue below. The tracker's "Filter display and disclaimer updates" row carries this note.
 - **Not briefed yet:** outcomes of the Nov 16 Genesis call.
 
