@@ -3,16 +3,25 @@ name: genesis-status
 description: "Genesis Sentiment 2.0 -- Oct 28 update: UAT underway; beta for MRL users only targeted Thu Oct 29 with go/no-go on the Wed Oct 28 call; HH access delayed ~2-3 weeks; Oct 23 go/no-go slipped (test DB still processing); Excel export phase 1; scope frozen; XFly team split/remap Oct 30-Nov 3; upload-your-own-insights debated Oct 12. Earlier -- Oct 1-2 Teams: duplicate-findings case was a faulty extraction that was re-run; Jan Chmelar says 500K+ findings will never be 100% right, 105 compute-hours to re-extract all, proposes sample-based quality assessment (Sentiment Analysis part 2 with Peter Baumeister's data scientists Oct 2); filter order decision = one global custom order matching XFly (Adi, Patrick agree). Sep 28 weekly: 'findings' confirmed as launch terminology, real concern is finding-quality not the label; Matt to get code access via Steve Bridgeman and quantify finding-identification issues ASAP; Patrick meeting the former-BI team (Ulf's backfill) Sep 29; adoption risk may be workflow inertia, not awareness. Also Sep 25: confirmed findings-extraction duplicate-findings defect (v2d prompt, fix exists in v2e but not canonical), independently flagged by Matt via dashboard note too; Matt's field-team manual-labeling idea (training data + trust-building) not yet raised with the team; ESMO sentiment ask blocked on 3 open questions; RMSD dropped as Figma source filter; PowerPoint export agreed for demo but Export button still broken. As of Sep 28, 2026."
 summary:
   stands: "Sentiment 2.0 has been in soft launch for about three weeks. The Genesis vs GPTeal comparison is done and reviewed; it points to custom topics (sentiment defined on the fly) as the key to adoption."
-  latest: "Nov 18 Tracker note: Genesis was more repeatable, but users prefer GPTeal for custom-topic sentiment. Nov 19 check-in: Legal/compliance does not want chat turned on, no more releases this year, and the insights process is being reworked upstream. The Nov 16 Genesis call outcomes still have not been briefed."
-  next: "Get the Nov 16 call outcomes (Jan's dominant-sentiment test, Kapildev's replication), settle the TA dropdown and disclaimer (Nov 18 weekly), and prioritize the roadmap at the Dec 9 in-person day."
+  latest: "Dec 3: Patrick (now also interim Process and Systems lead) named the XFly-vs-Genesis insight-count mismatch his top Genesis problem. Oncology's Rogier wants a 2028 sentiment goal, which Patrick sees as the same need as USMA's: specific topics tracked over time. USMA's 2027 priorities name Genesis the standard for sentiment."
+  next: "Draft Patrick's reply to Rogier, run the roadmap working session at the Dec 9 in-person day (V4 deck), and scope an insight-count reconciliation."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 4b881dac-e446-4b63-b338-c9ba1f6228ea
-  modified: 2026-11-11T19:24:07.869Z
+  modified: 2026-12-07T16:36:34.400Z
 ---
 
-## Current State (Sep 4, 2026; updated Nov 20)
+## Current State (Sep 4, 2026; updated Dec 7)
+
+**Dec 3 weekly check-in (transcript) + Dec 1-3 GEMINI email + USMA priorities slide:**
+- **Patrick is interim Process and Systems lead** (Sonja Rivera leaving; P&S owns every Veeva system, portals, RevOps). Less availability for the innovation team for a few months; he will "rely on JPA more than ever" to help Gem, Cinnamon and Shannon execute.
+- **Patrick's #1 Genesis problem for the Dec 9 session: insight-count consistency.** "I go to X-Fly and I get 37... Genesis, I get 32", the "original sin of Genesis where the users don't trust it"; no one is giving an inch (side-load idea vs Jan's objections). Colin's proposed action: an evaluation covering sample-size tolerance, timing/sequencing, technical variance, a side-by-side run or an architecture fix. Colin also suggested sentiment may not need a number (a directional lean).
+- **Rogier Press (Global Director Medical Affairs, Upper-GI V&I lead, Oncology) email Dec 1:** wants a V&I goal for calderasib: a 10% (absolute, e.g. 30 to 40%) increase in SL/KDM sentiment/recognition of its differentiated clinical profile by Q2 2028; he called the tool "GEMINI" (name mix-up with Genesis). Patrick replied that TA-specific sub-topics are coming and he'll take it to the Genesis team as a target. Dec 3: Patrick says it's "the same phenotype as what USMA is asking for: more detail on specific topics that we can track over time." **Matt to draft Patrick a reply** (reshape the goal so Sentiment 2.0 can deliver; separate sentiment from recognition).
+- **Patrick's talking point** (Latin America leadership, "why Genesis over GPTeal"): Genesis delivers consistency; "trust the foundation, then use your expertise to go deeper"; "if it's consistently wrong, tell us, we tune it." Matt cautioned that criticizing GPTeal's consistency can undermine Merck's enterprise chatbot.
+- **Matt (Dec 3): uploads and custom topics are "the existential question of Genesis"**; Jan is resistant because it is a major rebuild he won't start without certainty it's worth it. Genesis came up repeatedly at the SVP town hall (Patrick: SVP is overselling it a little).
+- **USMA 2027 Strategic Priorities (Gem's slide, revised Nov 23):** includes "Establish GENESIS as the standard for sentiment analysis and strengthen the end-to-end insights process", MSL Co-Pilot / AI-enabled scientific engagement, US-specific IEGP planning, and data-driven scientific engagement to address gaps in care. Gem is bringing two USMA slides to Dec 9.
+- **Field Experience Blueprint** (Accenture; USMA): Patrick, Gem and Janine meeting the week of Dec 7; possible joint innovation and Process and Systems project. Details unknown.
 
 **JPA position on the medium-term direction (Matt, Nov 30):** the next iteration should combine GPTeal's flexibility (users upload their own data and ask about any topic) with Genesis's platform benefits (structured output, heatmaps, export) and consistent answers, since GPTeal falls short on repeatability. Details in [[project-genesis-next-iteration]]; used in the Dec 8/9 F2F V2 deck.
 
@@ -136,9 +145,9 @@ Key shifts from the user feedback session with Kate Lynn, Kristen, Gem, Adi, Ted
 
 ## X-fly / Platform Evolution
 
-- Viva/X-fly may not have a long-term future for insights. VML (current vendor) is not effective. IAmRemarkable IT is "chomping at the bit" to build a replacement.
+- Veeva/X-fly may not have a long-term future for insights. VML (current vendor) is not effective. IAmRemarkable IT is "chomping at the bit" to build a replacement.
 - Patrick envisions: "Genesis becomes the brand of scientific insights."
-- Colin: third big pharma client to say Viva doesn't have a long-term future for insights.
+- Colin: third big pharma client to say Veeva doesn't have a long-term future for insights.
 
 ## Key Decisions and Debates
 
@@ -269,10 +278,10 @@ Previewed Figma board with Joseph Cianciulli, Kate Lynn Bill, and Gem Roy. Key f
 
 Michael Hamann's (EMEAC hub lead) project: global value dossiers in Gemini Notebook for HTA assessments. **Status: wait-and-see.** SRO (Strategic Realization Office, Sashin's team under Eric) setting up small workshops. Patrick suggested starting with Gemini Notebook + upload GVD. They're scheduling during Patrick's vacation, broken into 15 small meetings. JPA involvement only if they decide it's promising and need a larger virtual workshop. Patrick explicitly trying to keep JPA out -- focus should be Congress and Genesis.
 
-## Viva/X-fly Future (Sep 3 discussion)
+## Veeva/X-fly Future (Sep 3 discussion)
 
-- Patrick frustrated with Viva Medical Insights progress. "What are you doing? We don't want half this stuff."
-- Colin: JPA's official position is everyone should wait a year because of the Viva roadmap. It may turn around.
+- Patrick frustrated with Veeva Medical Insights progress. "What are you doing? We don't want half this stuff."
+- Colin: JPA's official position is everyone should wait a year because of the Veeva roadmap. It may turn around.
 - If Merck builds own system, would need to connect to MDM for institution/account resolution.
 - Institution tagging is a major data quality problem: "Other" overwhelmingly selected for institution field. Not a Genesis problem -- it's a data input problem. Germany country directors curate/filter insights before entry.
 - Gem's Insights Coach Agent could help with tagging best practices ("just a reminder, do you need to include...").
@@ -376,7 +385,7 @@ Michael Hamann's (EMEAC hub lead) project: global value dossiers in Gemini Noteb
 ### Andy (Pulmonary Hypertension / COPD) -- How the Field Captures Sentiment Today (meeting-note excerpt, screenshot Oct 21; meeting date not shown)
 - **Who:** Andy led implementation and strategic execution for the pulmonary hypertension and COPD teams after recently moving off the CVM team; Daryl works with Andy; Charles and Patrick were also on. Matt introduced as a JPA data scientist; the discussion gathered Andy's feedback on Genesis (data used, how often analysis is done, how it fits the workflow, how it is shared, and whether outputs should be monthly or quarterly).
 - **Current process:** PH team moved from tracking 31 high-priority accounts with labor-intensive PowerPoint slides to a **quarterly account-level review** (priority accounts via ACE and DHH enterprise data; accounts lagging peers in guideline-concordant care). Summaries go to Brandon, Dean, and Bjorn. 16 priority accounts in scope; monthly sessions at US MAP meetings (20-30 min).
-- **Sentiment capture via Copilot + Microsoft Forms:** RMSDs fill a Form within **5-10 minutes** after an engagement and rate each insight 1-5 (1 = uncertainty, 3 = neutral, 5 = positive) using detailed assessment criteria; each entry is timestamped, and Copilot builds the analysis. Forms feed automated PowerPoint account summaries and quarterly cross-functional workshops. Viva does not yet provide a usable account-level capture. Andy said sentiment capture was initially hard (new method plus double documentation) but is now sustainable.
+- **Sentiment capture via Copilot + Microsoft Forms:** RMSDs fill a Form within **5-10 minutes** after an engagement and rate each insight 1-5 (1 = uncertainty, 3 = neutral, 5 = positive) using detailed assessment criteria; each entry is timestamped, and Copilot builds the analysis. Forms feed automated PowerPoint account summaries and quarterly cross-functional workshops. Veeva does not yet provide a usable account-level capture. Andy said sentiment capture was initially hard (new method plus double documentation) but is now sustainable.
 - **Validation:** Andy and Daryl check RMSD sentiment against enterprise data in a master tracker. The two sources have generally correlated closely enough that Andy considers the form data accurate for telling the account story. ACE shares enterprise data monthly (moved from quarterly); the broader team stays blind to it so sentiment is not biased by prior-quarter trends.
 - **Gaps relevant to Genesis:** Insights only captures what RMSDs intentionally enter, so it does not always give the full account picture (hence the Form). **Form entries cannot be linked back to individual XFly insights** because account-level data is de-identified for compliance, and account lists change quarterly so naming is inconsistent (bracketed labels vs. dropdowns). Account-level analysis remains needed through the product lifecycle (pre-approval snapshots, post-approval data/medical-value narrative; COPD narrative changes).
 - **Patrick's sentiment 2.0 pitch (same meeting):** described the findings-based approach (LLM decomposes each selected insight into atomic findings and separate topics, analyzes sentiment per finding, runs repeatability checks); UI shows sentiment per driver, an AI summary, and linked findings so users can review the source insight and challenge a negative vs. neutral call; results below a relatively high confidence threshold are excluded; topics are LLM-generated from the full dataset, not predefined (e.g. nutrition, weight gain); roadmap includes following a topic and asking questions via chat. **Release expected "the following week" with two real but non-editable demo datasets (one oncology); a later version lets users filter their own data; initial launch supports Excel export** -- reliable data first, then customizable visuals and reports rather than a fully prescriptive product.
